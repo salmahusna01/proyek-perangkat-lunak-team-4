@@ -1,0 +1,71 @@
+.panel {
+    border-radius: 12px !important;
+    overflow: visible !important;      
+    height: auto !important;           
+    min-height: auto !important;
+    border: 1px solid #ddd;
+}
+
+.panel-info {
+    overflow: visible !important;     
+    height: auto !important;          
+}
+
+.panel-heading {
+    border-radius: 12px 12px 0 0 !important;
+    padding: 18px !important;
+    background: #3b5bb2 !important;
+    color: #fff !important;
+    text-align: center;
+}
+
+.panel-title {
+    font-size: 20px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.panel-body {
+    overflow: visible !important;      
+    height: auto !important;
+    padding: 20px !important;
+    padding-bottom: 30px !important;   
+}
+
+.form-control {
+    height: 42px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-shadow: none;
+    transition: border-color .2s;
+    width: 100% !important;
+}
+
+.form-control:focus {
+    border-color: #3b5bb2;
+    box-shadow: 0 0 5px rgba(59, 91, 178, 0.3);
+}
+
+.btn-primary {
+    background: #3b5bb2;
+    border-color: #2f4c99;
+    height: 42px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: #2f4c99;
+}
+
+.col-md-4 {
+    overflow: visible !important;     
+}
+
+form {
+    overflow: visible !important;     
+}
+
+/* Utilities */
+.mt-3 { margin-top: 15px; }
+.text-center { text-align: center; }
